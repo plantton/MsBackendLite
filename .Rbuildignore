@@ -6,3 +6,5 @@
 ^\.git$
 ^.*\.Rproj$
 ^\.Rproj\.user$
+^docs/design-patches$
+^proposals$
